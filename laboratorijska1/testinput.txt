@@ -1,0 +1,11 @@
+main()
+{
+ %% ovo je komentar %%
+ int a, b;
+ char c;
+ a = 356 + 0hex1F;
+ c = 'x';
+ case (a - 1) {
+  when 0oct7 : b = 2.5E-3;
+ }
+}
